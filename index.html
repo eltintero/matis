@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matis Importaciones SA de CV | Distribuidora de Alimentos Premium</title>
+  <meta name="description" content="Distribuidora de alimentos y productos premium para hoteles internacionales en Cancún y Riviera Maya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-bg: #fafafa;
+      --color-white: #ffffff;
+      --color-text: #1a1a2e;
+      --color-text-light: #555;
+      --color-accent: #0f4c75;
+      --color-accent-light: #e8f0f8;
+      --color-border: #e5e7eb;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    /* --- HEADER --- */
+    header {
+      background: var(--color-white);
+      border-bottom: 1px solid var(--color-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo-area h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      letter-spacing: -0.02em;
+    }
+
+    .logo-area p {
+      font-size: 0.8rem;
+      color: var(--color-text-light);
+      font-weight: 400;
+    }
+
+    nav a {
+      font-size: 0.85rem;
+      color: var(--color-text-light);
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: var(--color-accent); }
+
+    /* --- HERO --- */
+    .hero {
+      background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
+      color: #fff;
+      text-align: center;
+      padding: 72px 24px 64px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 32px;
+      opacity: 0.9;
+      line-height: 1.7;
+    }
+
+    .hero .cta-btn {
+      display: inline-block;
+      padding: 12px 32px;
+      background: #fff;
+      color: var(--color-accent);
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .hero .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    /* --- MAIN --- */
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- CATEGORY --- */
+    .category {
+      margin: 56px 0;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--color-accent);
+    }
+
+    .category-icon {
+      font-size: 1.5rem;
+    }
+
+    .category-header h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--color-accent);
+    }
+
+    .category-header span.count {
+      font-size: 0.8rem;
+      background: var(--color-accent-light);
+      color: var(--color-accent);
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    /* --- PRODUCT GRID --- */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-card .img-wrap {
+      width: 100%;
+      aspect-ratio: 1;
+      background: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .product-card img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .product-card .info {
+      padding: 12px 14px 16px;
+    }
+
+    .product-card .info h4 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--color-text);
+      text-transform: capitalize;
+    }
+
+    /* --- CONTACT --- */
+    .contact-section {
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 48px 32px;
+      margin: 64px 0;
+      text-align: center;
+    }
+
+    .contact-section h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--color-accent);
+    }
+
+    .contact-section .subtitle {
+      color: var(--color-text-light);
+      margin-bottom: 32px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .contact-item .icon {
+      width: 40px;
+      height: 40px;
+      background: var(--color-accent-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+    }
+
+    .contact-item .label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-text-light);
+      font-weight: 500;
+    }
+
+    .contact-item .value {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .contact-item a {
+      color: var(--color-accent);
+      text-decoration: none;
+    }
+
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* --- FOOTER --- */
+    footer {
+      background: var(--color-text);
+      color: rgba(255,255,255,0.7);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.82rem;
+    }
+
+    footer strong { color: #fff; }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 640px) {
+      .header-inner { flex-direction: column; align-items: flex-start; }
+      nav a { margin-left: 0; margin-right: 16px; }
+      .hero { padding: 48px 20px 40px; }
+      .product-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+      .contact-section { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="logo-area">
+        <h1>Matis Importaciones</h1>
+        <p>SA de CV</p>
+      </div>
+      <nav>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Productos Premium para la Industria Hotelera</h2>
+    <p>Somos distribuidores de alimentos y productos de calidad internacional para las principales cadenas hoteleras de Cancún y Riviera Maya.</p>
+    <a href="#productos" class="cta-btn">Ver Catálogo</a>
+  </section>
+
+  <!-- PRODUCTS -->
+  <main id="productos">
+
+    <!-- Protección Solar -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#9728;</span>
+        <h3>Protección Solar</h3>
+        <span class="count">10 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_30_SUNSCREEN_LOTION_8_OZ_237_ML.png" alt="SPF 30 Sunscreen Lotion" loading="lazy"></div><div class="info"><h4>Original SPF 30 Sunscreen Lotion 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_50_SUNSCREEN_LOTION_8_OZ_237_ML.png" alt="SPF 50 Sunscreen Lotion" loading="lazy"></div><div class="info"><h4>Original SPF 50 Sunscreen Lotion 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_70_SUNSCREEN_LOTION_8_OZ_237_ML.png" alt="SPF 70 Sunscreen Lotion" loading="lazy"></div><div class="info"><h4>Original SPF 70 Sunscreen Lotion 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_50_SUNSCREEN_SPRAY_6_OZ_170_GR.png" alt="SPF 50 Sunscreen Spray" loading="lazy"></div><div class="info"><h4>Original SPF 50 Sunscreen Spray 6 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_70_SUNSCREEN_SPRAY_6_OZ.png" alt="SPF 70 Sunscreen Spray" loading="lazy"></div><div class="info"><h4>Original SPF 70 Sunscreen Spray 6 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/AFTER_SUN_COOL_DOWN_GEL_8_OZ_237_ML.png" alt="After Sun Cool Down Gel" loading="lazy"></div><div class="info"><h4>After Sun Cool Down Gel 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/AFTER_SUN_COOL_DOWN_LOTION_8_OZ_237_ML.png" alt="After Sun Cool Down Lotion" loading="lazy"></div><div class="info"><h4>After Sun Cool Down Lotion 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_50_CLEAR_FACE_SUNSCREEN_LOTION_3_OZ_88_ML.png" alt="SPF 50 Clear Face Lotion" loading="lazy"></div><div class="info"><h4>Original SPF 50 Clear Face Lotion 3 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ORIGINAL_SPF_30_SUNSCREEN_FACE_STICK_0_45_OZ_13_GR.png" alt="SPF 30 Face Stick" loading="lazy"></div><div class="info"><h4>Original SPF 30 Face Stick 0.45 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/SPF_30_COCONUT_LIP_BALM.png" alt="SPF 30 Coconut Lip Balm" loading="lazy"></div><div class="info"><h4>SPF 30 Coconut Lip Balm</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Barras de Proteína -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#128170;</span>
+        <h3>Barras de Proteína</h3>
+        <span class="count">7 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_Soya_y_leche_sabor_Caramelo_45g.png" alt="Wild Protein Caramelo" loading="lazy"></div><div class="info"><h4>Wild Protein Caramelo 45g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_DE_SOYA_Y_LECHE_SABOR_A_CHOCOLATE.png" alt="Wild Protein Chocolate" loading="lazy"></div><div class="info"><h4>Wild Protein Chocolate</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_COCO.png" alt="Wild Protein Coco" loading="lazy"></div><div class="info"><h4>Wild Protein Coco</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_CACAHUATE.png" alt="Wild Protein Cacahuate" loading="lazy"></div><div class="info"><h4>Wild Protein Cacahuate</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_MOKA.png" alt="Wild Protein Moka" loading="lazy"></div><div class="info"><h4>Wild Protein Moka</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_O_SABOR_CHOCOLATE_AMARGO.png" alt="Wild Protein Chocolate Amargo" loading="lazy"></div><div class="info"><h4>Wild Protein Chocolate Amargo</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WILD_PROTEIN_NARANJA.png" alt="Wild Protein Naranja" loading="lazy"></div><div class="info"><h4>Wild Protein Naranja</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Galletas y Chocolates -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#127850;</span>
+        <h3>Galletas y Chocolates</h3>
+        <span class="count">22 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KINDER_HAPPY_HIPPO_KAKAO_103_5gr.png" alt="Kinder Happy Hippo Kakao" loading="lazy"></div><div class="info"><h4>Kinder Happy Hippo Kakao 103.5g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KINDER_HAPPY_HIPPO_AVELLANA_103_5gr.png" alt="Kinder Happy Hippo Avellana" loading="lazy"></div><div class="info"><h4>Kinder Happy Hippo Avellana 103.5g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KINDER_BUENO_MINI_BOLSA.png" alt="Kinder Bueno Mini" loading="lazy"></div><div class="info"><h4>Kinder Bueno Mini Bolsa</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NUTELLA_GO.png" alt="Nutella Go" loading="lazy"></div><div class="info"><h4>Nutella Go</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NUTELLA_BISCUITS_304gr.png" alt="Nutella Biscuits" loading="lazy"></div><div class="info"><h4>Nutella Biscuits 304g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MILANO_RASPBERRY_CHOCOLATE_7_OZ_198gr.png" alt="Milano Raspberry Chocolate" loading="lazy"></div><div class="info"><h4>Milano Raspberry Chocolate 198g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MILANO_ORENGE_CHOCOLATE_7OZ_198gr.png" alt="Milano Orange Chocolate" loading="lazy"></div><div class="info"><h4>Milano Orange Chocolate 198g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MILANO_MILK_CHOCOLATE_6_OZ_170gr.png" alt="Milano Milk Chocolate" loading="lazy"></div><div class="info"><h4>Milano Milk Chocolate 170g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MILANO_DARK_CHOCOLATE_7_OZ_198gr.png" alt="Milano Dark Chocolate" loading="lazy"></div><div class="info"><h4>Milano Dark Chocolate 198g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MILANO_MINT_7_OZ_198gr.png" alt="Milano Mint" loading="lazy"></div><div class="info"><h4>Milano Mint 198g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CAPTIVA_DARK_CHOCOLATE_7_2_Oz_204gr.png" alt="Captiva Dark Chocolate" loading="lazy"></div><div class="info"><h4>Captiva Dark Chocolate 204g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NANTUCKET_DARK_CHOCOLATE_7_2_Oz_204gr.png" alt="Nantucket Dark Chocolate" loading="lazy"></div><div class="info"><h4>Nantucket Dark Chocolate 204g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/SAUSALITO_MILK_CHOCOLATE_MACADAMIA_7_2_Oz_204gr.png" alt="Sausalito Milk Chocolate Macadamia" loading="lazy"></div><div class="info"><h4>Sausalito Milk Choc Macadamia 204g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CHESAPAPEAKE_DARK_CHOCOLATE_PECAN_204gr.png" alt="Chesapeake Dark Chocolate Pecan" loading="lazy"></div><div class="info"><h4>Chesapeake Dark Choc Pecan 204g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/TAHOE_WHITE_CHOCOLATE_MACADAMIA_7_2oz_204gr.png" alt="Tahoe White Chocolate Macadamia" loading="lazy"></div><div class="info"><h4>Tahoe White Choc Macadamia 204g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CHESSMEN_BUTTER_206GR_C_24.png" alt="Chessmen Butter" loading="lazy"></div><div class="info"><h4>Chessmen Butter 206g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CHIP_AHOY_SNDW_SNAK_SAKS_8OZ.png" alt="Chips Ahoy" loading="lazy"></div><div class="info"><h4>Chips Ahoy Snak Saks 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/OREO_MINI_CHOC_SNDW_SNAK_SAKS_8OZ.png" alt="Oreo Mini" loading="lazy"></div><div class="info"><h4>Oreo Mini Snak Saks 8 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/POCKY_GALLETA_CUBIERTA_CHOCOLATE_40GR_C_20.png" alt="Pocky Chocolate" loading="lazy"></div><div class="info"><h4>Pocky Chocolate 40g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/POCKY_GALLETA_CUBIERTA_FRESA_40GR_C_20.png" alt="Pocky Fresa" loading="lazy"></div><div class="info"><h4>Pocky Fresa 40g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/POCKY_GALLETA_CUBIERTA_COOKIES_AND_CREME_40GR_C_20.png" alt="Pocky Cookies and Creme" loading="lazy"></div><div class="info"><h4>Pocky Cookies &amp; Creme 40g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/ALMOND_JOY_BAR.png" alt="Almond Joy" loading="lazy"></div><div class="info"><h4>Almond Joy Bar</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Snacks Salados -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#127871;</span>
+        <h3>Snacks Salados</h3>
+        <span class="count">17 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOLDFISH_COLORS_6_6_OZ_187gr.png" alt="Goldfish Colors" loading="lazy"></div><div class="info"><h4>Goldfish Colors 187g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOLDFISH_ORIGINAL_6_6_OZ_187gr.png" alt="Goldfish Original" loading="lazy"></div><div class="info"><h4>Goldfish Original 187g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOLDFISH_XTRA_CHEDDAR_6_6_OZ_187gr.png" alt="Goldfish Xtra Cheddar" loading="lazy"></div><div class="info"><h4>Goldfish Xtra Cheddar 187g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOLDFISH_CHEDDAR_6_6_OZ_187gr.png" alt="Goldfish Cheddar" loading="lazy"></div><div class="info"><h4>Goldfish Cheddar 187g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOLDFISH_PARMESAN_6_6_OZ_187gr.png" alt="Goldfish Parmesan" loading="lazy"></div><div class="info"><h4>Goldfish Parmesan 187g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/RITZ_CHIPS_ORIGINAL_8_1Z.png" alt="Ritz Chips Original" loading="lazy"></div><div class="info"><h4>Ritz Chips Original 8.1 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/RITZ_CHIPS_SR_CRM_ONION_8_1Z.png" alt="Ritz Chips Sour Cream & Onion" loading="lazy"></div><div class="info"><h4>Ritz Chips Sour Cream &amp; Onion 8.1 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/RITZ_CRISP_CHEDDAR_8_1OZ.png" alt="Ritz Crisp Cheddar" loading="lazy"></div><div class="info"><h4>Ritz Crisp Cheddar 8.1 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/RITZ_CRISP_VEGGIE_8_1OZ.png" alt="Ritz Crisp Veggie" loading="lazy"></div><div class="info"><h4>Ritz Crisp Veggie 8.1 oz</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KETTLE_SEA_SALT_5Z_141g.png" alt="Kettle Sea Salt" loading="lazy"></div><div class="info"><h4>Kettle Sea Salt 141g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KETTLE_SALT_VNEGAR_5Z_141g.png" alt="Kettle Salt & Vinegar" loading="lazy"></div><div class="info"><h4>Kettle Salt &amp; Vinegar 141g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KETTLE_DILL_PICKLE_5Z_141g.png" alt="Kettle Dill Pickle" loading="lazy"></div><div class="info"><h4>Kettle Dill Pickle 141g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/KETTLE_BARBEQUE_5Z_141g.png" alt="Kettle Barbeque" loading="lazy"></div><div class="info"><h4>Kettle Barbeque 141g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CHEEZ_IT_ORIGINAL_1_5OZ_42GR.png" alt="Cheez-It Original" loading="lazy"></div><div class="info"><h4>Cheez-It Original 42g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/CHEEZ_IT_WHITE_CHEDDAR_1_5OZ_42GR.png" alt="Cheez-It White Cheddar" loading="lazy"></div><div class="info"><h4>Cheez-It White Cheddar 42g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/PRINGLES_ADOBADAS_124_Gr.png" alt="Pringles Adobadas" loading="lazy"></div><div class="info"><h4>Pringles Adobadas 124g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/SNYDERS_RODS.png" alt="Snyder's Rods" loading="lazy"></div><div class="info"><h4>Snyder's Rods</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Dulces y Confitería -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#127852;</span>
+        <h3>Dulces y Confitería</h3>
+        <span class="count">18 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NERDS_RAINBOW_BOX_141_7_gr.png" alt="Nerds Rainbow" loading="lazy"></div><div class="info"><h4>Nerds Rainbow 141.7g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NERDS_GRAPE_STRAWBERRY_BOX_142gr.png" alt="Nerds Grape & Strawberry" loading="lazy"></div><div class="info"><h4>Nerds Grape &amp; Strawberry 142g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NERDS_ROPE_VERY_BERRY_BOLSA_26GR_C_24.png" alt="Nerds Rope Very Berry" loading="lazy"></div><div class="info"><h4>Nerds Rope Very Berry 26g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/NERDS_ROPE_RAINBOW_BOLSA_26GR_C_24.png" alt="Nerds Rope Rainbow" loading="lazy"></div><div class="info"><h4>Nerds Rope Rainbow 26g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/SWEETARTS_ORIGINAL_BOX_141gr.png" alt="SweeTarts Original" loading="lazy"></div><div class="info"><h4>SweeTarts Original 141g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WARHEADS_OOZE_CHEWZ_CARAMELO_SUAVE_AGRIDULCE_50gr.png" alt="Warheads Ooze Chewz" loading="lazy"></div><div class="info"><h4>Warheads Ooze Chewz 50g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WARHEADS_EXTREME_SOUR_CARAMELO_SOLIDO_ACIDULADO_28gr.png" alt="Warheads Extreme Sour 28g" loading="lazy"></div><div class="info"><h4>Warheads Extreme Sour 28g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WARHEADS_EXTREME_SOUR_CARAMELO_SOLIDO_ACIDULADO_56gr.png" alt="Warheads Extreme Sour 56g" loading="lazy"></div><div class="info"><h4>Warheads Extreme Sour 56g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/Warheads_SUPER_SOUR_SPRAY_20ml.png" alt="Warheads Super Sour Spray" loading="lazy"></div><div class="info"><h4>Warheads Super Sour Spray 20ml</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WARHEADS_SOUR_JELLY_BEANS_4OZ_113G_C_12.png" alt="Warheads Sour Jelly Beans" loading="lazy"></div><div class="info"><h4>Warheads Sour Jelly Beans 113g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/JOLLY_RANCHER_CHEWY_POPPERS_175GR.png" alt="Jolly Rancher Chewy Poppers" loading="lazy"></div><div class="info"><h4>Jolly Rancher Chewy Poppers 175g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/JUJYFRUITS_CARAMELO_SUAVE_142GR_C_12.png" alt="Jujyfruits" loading="lazy"></div><div class="info"><h4>Jujyfruits 142g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MIKE_AND_IKE_MEGA_MIX_CARAMELO_SUAVE_120GR_C_12.png" alt="Mike and Ike Mega Mix" loading="lazy"></div><div class="info"><h4>Mike and Ike Mega Mix 120g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MIKE_AND_IKE_TROPICAL_TYPHOON_CARAMELO_SUAVE_120GR_C_12.png" alt="Mike and Ike Tropical Typhoon" loading="lazy"></div><div class="info"><h4>Mike and Ike Tropical Typhoon 120g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/WELCH_S_MIXDED_FRUIT_22_7GR_C_66.png" alt="Welch's Mixed Fruit" loading="lazy"></div><div class="info"><h4>Welch's Mixed Fruit 22.7g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/DULCE_ROL-LIPS_ICEE_35GR.png" alt="Rol-Lips ICEE" loading="lazy"></div><div class="info"><h4>Rol-Lips ICEE 35g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/DULCE_PEZ_Y_DISPENSADOR_VARIOS_24_7_G.png" alt="PEZ Dispensador" loading="lazy"></div><div class="info"><h4>PEZ Dispensador 24.7g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/DULCE_PASTA_ICEE_VARIOS_SABORES_30GR.png" alt="ICEE Pasta" loading="lazy"></div><div class="info"><h4>ICEE Pasta Varios Sabores 30g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/GOMITA_DE_GERENETINA_OSO_FRESA.png" alt="Gomita Oso Fresa" loading="lazy"></div><div class="info"><h4>Gomita de Grenetina Oso Fresa</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Barras Saludables -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#127793;</span>
+        <h3>Barras Saludables</h3>
+        <span class="count">2 productos</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/kind_Dark_Chocolate_Nuts_Sea_salt_40_Gr.png" alt="Kind Dark Chocolate Nuts & Sea Salt" loading="lazy"></div><div class="info"><h4>Kind Dark Choc Nuts &amp; Sea Salt 40g</h4></div></div>
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/kind_Peanut_Butter_Dark_Chocolate_40_Gr.png" alt="Kind Peanut Butter Dark Chocolate" loading="lazy"></div><div class="info"><h4>Kind Peanut Butter Dark Choc 40g</h4></div></div>
+      </div>
+    </section>
+
+    <!-- Bebidas -->
+    <section class="category">
+      <div class="category-header">
+        <span class="category-icon">&#127866;</span>
+        <h3>Bebidas</h3>
+        <span class="count">1 producto</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card"><div class="img-wrap"><img src="matis_images/MOUNTAIN_DEW_355ML_12OZ_C_36.png" alt="Mountain Dew" loading="lazy"></div><div class="info"><h4>Mountain Dew 355ml</h4></div></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contacto">
+      <h3>Contáctanos</h3>
+      <p class="subtitle">Estamos listos para atender las necesidades de tu hotel</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="icon">&#128205;</div>
+          <div>
+            <div class="label">Dirección</div>
+            <div class="value">Luis Donaldo Colosio Mz 13, Lt 1A<br>Bonfil, 77560, Cancún, México</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">&#128222;</div>
+          <div>
+            <div class="label">Teléfono</div>
+            <div class="value"><a href="tel:+529982358179">998 235 8179</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="icon">&#9993;</div>
+          <div>
+            <div class="label">Correo electrónico</div>
+            <div class="value"><a href="mailto:matis.importaciones@gmail.com">matis.importaciones@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 <strong>Matis Importaciones SA de CV</strong>. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

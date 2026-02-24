@@ -1,0 +1,484 @@
+[
+  {
+    "filename": "ORIGINAL_SPF_30_SUNSCREEN_LOTION_8_OZ_237_ML.png",
+    "description": "ORIGINAL SPF 30 SUNSCREEN LOTION 8 OZ/237 ML",
+    "barcode": "·871760001930",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_50_SUNSCREEN_LOTION_8_OZ_237_ML.png",
+    "description": "ORIGINAL SPF 50 SUNSCREEN LOTION 8 OZ/237 ML",
+    "barcode": "·871760001947",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_70_SUNSCREEN_LOTION_8_OZ_237_ML.png",
+    "description": "ORIGINAL SPF 70 SUNSCREEN LOTION 8 OZ/237 ML",
+    "barcode": "·871760002098",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_50_SUNSCREEN_SPRAY_6_OZ_170_GR.png",
+    "description": "ORIGINAL SPF 50 SUNSCREEN SPRAY 6 OZ/170 GR",
+    "barcode": "·871760001978",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_70_SUNSCREEN_SPRAY_6_OZ.png",
+    "description": "ORIGINAL SPF 70 SUNSCREEN SPRAY 6 OZ",
+    "barcode": "·871760002081",
+    "has_image": true
+  },
+  {
+    "filename": "AFTER_SUN_COOL_DOWN_GEL_8_OZ_237_ML.png",
+    "description": "AFTER SUN COOL DOWN GEL 8 OZ/237 ML",
+    "barcode": "·871760002005",
+    "has_image": true
+  },
+  {
+    "filename": "AFTER_SUN_COOL_DOWN_LOTION_8_OZ_237_ML.png",
+    "description": "AFTER SUN COOL DOWN LOTION 8 OZ /237 ML",
+    "barcode": "·871760002012",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_50_CLEAR_FACE_SUNSCREEN_LOTION_3_OZ_88_ML.png",
+    "description": "ORIGINAL SPF 50 CLEAR FACE SUNSCREEN LOTION 3 OZ/88 ML",
+    "barcode": "·871760002975",
+    "has_image": true
+  },
+  {
+    "filename": "ORIGINAL_SPF_30_SUNSCREEN_FACE_STICK_0_45_OZ_13_GR.png",
+    "description": "ORIGINAL SPF 30 SUNSCREEN FACE STICK 0.45 OZ/13 GR",
+    "barcode": "·871760003095",
+    "has_image": true
+  },
+  {
+    "filename": "SPF_30_COCONUT_LIP_BALM.png",
+    "description": "SPF 30 COCONUT LIP BALM",
+    "barcode": "·871760003583",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_Soya_y_leche_sabor_Caramelo_45g.png",
+    "description": "WILD PROTEIN Soya y leche sabor Caramelo 45g",
+    "barcode": "·7804673910993",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_DE_SOYA_Y_LECHE_SABOR_A_CHOCOLATE.png",
+    "description": "WILD PROTEIN DE SOYA Y LECHE SABOR A CHOCOLATE",
+    "barcode": "7804673910948",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_COCO.png",
+    "description": "WILD PROTEIN COCO",
+    "barcode": "7804673910962",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_CACAHUATE.png",
+    "description": "WILD PROTEIN CACAHUATE",
+    "barcode": "7804673910955",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_MOKA.png",
+    "description": "WILD PROTEIN MOKA",
+    "barcode": "7503048873009",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_O_SABOR_CHOCOLATE_AMARGO.png",
+    "description": "WILD PROTEIN O SABOR CHOCOLATE AMARGO",
+    "barcode": "7804673910979",
+    "has_image": true
+  },
+  {
+    "filename": "WILD_PROTEIN_NARANJA.png",
+    "description": "WILD PROTEIN NARANJA",
+    "barcode": "7503048873030",
+    "has_image": true
+  },
+  {
+    "filename": "KINDER_HAPPY_HIPPO_KAKAO_103_5gr.png",
+    "description": "KINDER HAPPY HIPPO KAKAO 103.5gr",
+    "barcode": "4008400441023",
+    "has_image": true
+  },
+  {
+    "filename": "KINDER_HAPPY_HIPPO_AVELLANA_103_5gr.png",
+    "description": "KINDER HAPPY HIPPO AVELLANA 103.5gr",
+    "barcode": "8000500423530",
+    "has_image": true
+  },
+  {
+    "filename": "MILANO_RASPBERRY_CHOCOLATE_7_OZ_198gr.png",
+    "description": "MILANO RASPBERRY CHOCOLATE 7 OZ 198gr",
+    "barcode": "014100074816",
+    "has_image": true
+  },
+  {
+    "filename": "MILANO_ORENGE_CHOCOLATE_7OZ_198gr.png",
+    "description": "MILANO ORENGE CHOCOLATE 7OZ 198gr",
+    "barcode": "014100074359",
+    "has_image": true
+  },
+  {
+    "filename": "MILANO_MILK_CHOCOLATE_6_OZ_170gr.png",
+    "description": "MILANO MILK CHOCOLATE 6 OZ 170gr",
+    "barcode": "014100099970",
+    "has_image": true
+  },
+  {
+    "filename": "MILANO_DARK_CHOCOLATE_7_OZ_198gr.png",
+    "description": "MILANO DARK CHOCOLATE 7 OZ 198gr",
+    "barcode": "014100074724",
+    "has_image": true
+  },
+  {
+    "filename": "MILANO_MINT_7_OZ_198gr.png",
+    "description": "MILANO MINT 7 OZ 198gr",
+    "barcode": "014100079477",
+    "has_image": true
+  },
+  {
+    "filename": "CAPTIVA_DARK_CHOCOLATE_7_2_Oz_204gr.png",
+    "description": "CAPTIVA DARK CHOCOLATE 7.2 Oz 204gr",
+    "barcode": "014100082033",
+    "has_image": true
+  },
+  {
+    "filename": "NANTUCKET_DARK_CHOCOLATE_7_2_Oz_204gr.png",
+    "description": "NANTUCKET DARK CHOCOLATE 7.2 Oz 204gr",
+    "barcode": "014100078609",
+    "has_image": true
+  },
+  {
+    "filename": "SAUSALITO_MILK_CHOCOLATE_MACADAMIA_7_2_Oz_204gr.png",
+    "description": "SAUSALITO MILK CHOCOLATE MACADAMIA 7.2 Oz 204gr",
+    "barcode": "*014100077121",
+    "has_image": true
+  },
+  {
+    "filename": "CHESAPAPEAKE_DARK_CHOCOLATE_PECAN_204gr.png",
+    "description": "CHESAPAPEAKE DARK CHOCOLATE PECAN 204gr",
+    "barcode": "014100077084",
+    "has_image": true
+  },
+  {
+    "filename": "TAHOE_WHITE_CHOCOLATE_MACADAMIA_7_2oz_204gr.png",
+    "description": "TAHOE WHITE CHOCOLATE MACADAMIA 7.2oz 204gr",
+    "barcode": "014100075226",
+    "has_image": true
+  },
+  {
+    "filename": "GOLDFISH_COLORS_6_6_OZ_187gr.png",
+    "description": "GOLDFISH COLORS 6.6 OZ 187gr",
+    "barcode": "014100085393",
+    "has_image": true
+  },
+  {
+    "filename": "GOLDFISH_ORIGINAL_6_6_OZ_187gr.png",
+    "description": "GOLDFISH ORIGINAL 6.6 OZ 187gr",
+    "barcode": "014100085508",
+    "has_image": true
+  },
+  {
+    "filename": "GOLDFISH_XTRA_CHEDDAR_6_6_OZ_187gr.png",
+    "description": "GOLDFISH XTRA CHEDDAR 6.6 OZ 187gr",
+    "barcode": "014100085485",
+    "has_image": true
+  },
+  {
+    "filename": "GOLDFISH_CHEDDAR_6_6_OZ_187gr.png",
+    "description": "GOLDFISH CHEDDAR 6.6 OZ 187gr",
+    "barcode": "014100127987",
+    "has_image": true
+  },
+  {
+    "filename": "GOLDFISH_PARMESAN_6_6_OZ_187gr.png",
+    "description": "GOLDFISH PARMESAN 6.6 OZ 187gr",
+    "barcode": "014100085461",
+    "has_image": true
+  },
+  {
+    "filename": "CHIP_AHOY_SNDW_SNAK_SAKS_8OZ.png",
+    "description": "CHIP AHOY SNDW SNAK SAKS 8OZ",
+    "barcode": "044000007133",
+    "has_image": true
+  },
+  {
+    "filename": "OREO_MINI_CHOC_SNDW_SNAK_SAKS_8OZ.png",
+    "description": "OREO MINI CHOC SNDW SNAK SAKS 8OZ",
+    "barcode": "044000015923",
+    "has_image": true
+  },
+  {
+    "filename": "RITZ_CHIPS_ORIGINAL_8_1Z.png",
+    "description": "RITZ CHIPS ORIGINAL 8.1Z",
+    "barcode": "044000051044",
+    "has_image": true
+  },
+  {
+    "filename": "RITZ_CHIPS_SR_CRM_ONION_8_1Z.png",
+    "description": "RITZ CHIPS SR CRM & ONION  8.1Z",
+    "barcode": "044000051051",
+    "has_image": true
+  },
+  {
+    "filename": "RITZ_CRISP_CHEDDAR_8_1OZ.png",
+    "description": "RITZ CRISP CHEDDAR 8.1OZ",
+    "barcode": "044000051068",
+    "has_image": true
+  },
+  {
+    "filename": "RITZ_CRISP_VEGGIE_8_1OZ.png",
+    "description": "RITZ CRISP VEGGIE 8.1OZ",
+    "barcode": "044000051099",
+    "has_image": true
+  },
+  {
+    "filename": "KETTLE_SEA_SALT_5Z_141g.png",
+    "description": "KETTLE SEA SALT 5Z 141g",
+    "barcode": "084114009982",
+    "has_image": true
+  },
+  {
+    "filename": "KETTLE_SALT_VNEGAR_5Z_141g.png",
+    "description": "KETTLE SALT & VNEGAR 5Z 141g",
+    "barcode": "084114009968",
+    "has_image": true
+  },
+  {
+    "filename": "KETTLE_DILL_PICKLE_5Z_141g.png",
+    "description": "KETTLE DILL PICKLE 5Z 141g",
+    "barcode": "084114128041",
+    "has_image": true
+  },
+  {
+    "filename": "KETTLE_BARBEQUE_5Z_141g.png",
+    "description": "KETTLE BARBEQUE 5Z 141g",
+    "barcode": "084114114495",
+    "has_image": true
+  },
+  {
+    "filename": "NERDS_RAINBOW_BOX_141_7_gr.png",
+    "description": "NERDS RAINBOW BOX 141.7 gr",
+    "barcode": "0079200558338",
+    "has_image": true
+  },
+  {
+    "filename": "NERDS_GRAPE_STRAWBERRY_BOX_142gr.png",
+    "description": "NERDS GRAPE & STRAWBERRY BOX 142gr",
+    "barcode": "079200616007",
+    "has_image": true
+  },
+  {
+    "filename": "SWEETARTS_ORIGINAL_BOX_141gr.png",
+    "description": "SWEETARTS ORIGINAL BOX 141gr",
+    "barcode": "079200928391",
+    "has_image": true
+  },
+  {
+    "filename": "PRINGLES_ADOBADAS_124_Gr.png",
+    "description": "PRINGLES ADOBADAS 124 Gr",
+    "barcode": "038000263804",
+    "has_image": true
+  },
+  {
+    "filename": "KINDER_BUENO_MINI_BOLSA.png",
+    "description": "KINDER BUENO MINI BOLSA",
+    "barcode": "8000500253687",
+    "has_image": true
+  },
+  {
+    "filename": "NUTELLA_GO.png",
+    "description": "NUTELLA GO",
+    "barcode": "80050100",
+    "has_image": true
+  },
+  {
+    "filename": "WELCH_S_MIXDED_FRUIT_22_7GR_C_66.png",
+    "description": "WELCH S MIXDED FRUIT 22.7GR C/66",
+    "barcode": "034856668084",
+    "has_image": true
+  },
+  {
+    "filename": "DULCE_ROL-LIPS_ICEE_35GR.png",
+    "description": "DULCE ROL-LIPS ICEE 35GR",
+    "barcode": "840004027357",
+    "has_image": true
+  },
+  {
+    "filename": "Warheads_SUPER_SOUR_SPRAY_20ml.png",
+    "description": "Warheads SUPER SOUR SPRAY 20ml",
+    "barcode": "032134217184",
+    "has_image": true
+  },
+  {
+    "filename": "CHEEZ_IT_ORIGINAL_1_5OZ_42GR.png",
+    "description": "CHEEZ IT ORIGINAL 1.5OZ (42GR)",
+    "barcode": "24100122615",
+    "has_image": true
+  },
+  {
+    "filename": "CHEEZ_IT_WHITE_CHEDDAR_1_5OZ_42GR.png",
+    "description": "CHEEZ IT WHITE CHEDDAR 1.5OZ (42GR)",
+    "barcode": "024100126606",
+    "has_image": true
+  },
+  {
+    "filename": "DULCE_PEZ_Y_DISPENSADOR_VARIOS_24_7_G.png",
+    "description": "DULCE PEZ Y DISPENSADOR VARIOS 24.7 G",
+    "barcode": "73621091160,73621091504, 73621094246, 73621095212",
+    "has_image": true
+  },
+  {
+    "filename": "DULCE_PASTA_ICEE_VARIOS_SABORES_30GR.png",
+    "description": "DULCE PASTA ICEE VARIOS SABORES 30GR",
+    "barcode": "840004027326",
+    "has_image": true
+  },
+  {
+    "filename": "GOMITA_DE_GERENETINA_OSO_FRESA.png",
+    "description": "GOMITA DE GERENETINA OSO FRESA",
+    "barcode": "7500463559730",
+    "has_image": true
+  },
+  {
+    "filename": "NUTELLA_BISCUITS_304gr.png",
+    "description": "NUTELLA BISCUITS 304gr",
+    "barcode": "009800830039",
+    "has_image": true
+  },
+  {
+    "filename": "WARHEADS_OOZE_CHEWZ_CARAMELO_SUAVE_AGRIDULCE_50gr.png",
+    "description": "WARHEADS OOZE CHEWZ CARAMELO SUAVE AGRIDULCE 50gr",
+    "barcode": "032134212271",
+    "has_image": true
+  },
+  {
+    "filename": "WARHEADS_EXTREME_SOUR_CARAMELO_SOLIDO_ACIDULADO_28gr.png",
+    "description": "WARHEADS EXTREME SOUR CARAMELO SOLIDO ACIDULADO 28gr",
+    "barcode": "032134233498",
+    "has_image": true
+  },
+  {
+    "filename": "WARHEADS_EXTREME_SOUR_CARAMELO_SOLIDO_ACIDULADO_56gr.png",
+    "description": "WARHEADS EXTREME SOUR CARAMELO SOLIDO ACIDULADO 56gr",
+    "barcode": "032134233511",
+    "has_image": true
+  },
+  {
+    "filename": "WARHEADS_SOUR_JELLY_BEANS_4OZ_113G_C_12.png",
+    "description": "WARHEADS SOUR JELLY BEANS 4OZ (113G) C/12",
+    "barcode": "032134235010",
+    "has_image": true
+  },
+  {
+    "filename": "JUJYFRUITS_CARAMELO_SUAVE_142GR_C_12.png",
+    "description": "JUJYFRUITS CARAMELO SUAVE 142GR C/12",
+    "barcode": "041420127052",
+    "has_image": true
+  },
+  {
+    "filename": "MIKE_AND_IKE_MEGA_MIX_CARAMELO_SUAVE_120GR_C_12.png",
+    "description": "MIKE AND IKE MEGA MIX CARAMELO SUAVE 120GR C/12",
+    "barcode": "070970475368",
+    "has_image": true
+  },
+  {
+    "filename": "MIKE_AND_IKE_TROPICAL_TYPHOON_CARAMELO_SUAVE_120GR_C_12.png",
+    "description": "MIKE AND IKE TROPICAL TYPHOON CARAMELO SUAVE 120GR  C/12",
+    "barcode": "070970475351",
+    "has_image": true
+  },
+  {
+    "filename": "NERDS_ROPE_VERY_BERRY_BOLSA_26GR_C_24.png",
+    "description": "NERDS ROPE VERY BERRY BOLSA 26GR C/24",
+    "barcode": "041420045707",
+    "has_image": true
+  },
+  {
+    "filename": "NERDS_ROPE_RAINBOW_BOLSA_26GR_C_24.png",
+    "description": "NERDS ROPE RAINBOW BOLSA 26GR C/24",
+    "barcode": "041420045691",
+    "has_image": true
+  },
+  {
+    "filename": "JOLLY_RANCHER_GUMMIES_BOX_99GR.png",
+    "description": "JOLLY RANCHER GUMMIES BOX 99GR",
+    "barcode": "010700858405",
+    "has_image": false,
+    "error": "I/O operation on closed file."
+  },
+  {
+    "filename": "JOLLY_RANCHER_CHEWY_POPPERS_175GR.png",
+    "description": "JOLLY RANCHER CHEWY POPPERS 175GR",
+    "barcode": "010700701770",
+    "has_image": true
+  },
+  {
+    "filename": "CHESSMEN_BUTTER_206GR_C_24.png",
+    "description": "CHESSMEN BUTTER 206GR C/24",
+    "barcode": "014100079521",
+    "has_image": true
+  },
+  {
+    "filename": "MOUNTAIN_DEW_355ML_12OZ_C_36.png",
+    "description": "MOUNTAIN DEW 355ML (12OZ) C/36",
+    "barcode": "01208500",
+    "has_image": true
+  },
+  {
+    "filename": "kind_Dark_Chocolate_Nuts_Sea_salt_40_Gr.png",
+    "description": "kind Dark Chocolate Nuts &Sea salt 40 Gr",
+    "barcode": "602652176517",
+    "has_image": true
+  },
+  {
+    "filename": "kind_Peanut_Butter_Dark_Chocolate_40_Gr.png",
+    "description": "kind Peanut Butter Dark Chocolate 40 Gr",
+    "barcode": "602652170560",
+    "has_image": true
+  },
+  {
+    "filename": "SNYDERS_RODS.png",
+    "description": "SNYDERS RODS",
+    "barcode": "077975034064",
+    "has_image": true
+  },
+  {
+    "filename": "POCKY_GALLETA_CUBIERTA_CHOCOLATE_40GR_C_20.png",
+    "description": "POCKY GALLETA CUBIERTA CHOCOLATE 40GR C/20",
+    "barcode": "073141150040",
+    "has_image": true
+  },
+  {
+    "filename": "POCKY_GALLETA_CUBIERTA_FRESA_40GR_C_20.png",
+    "description": "POCKY GALLETA CUBIERTA FRESA 40GR C/20",
+    "barcode": "73141150057",
+    "has_image": true
+  },
+  {
+    "filename": "POCKY_GALLETA_CUBIERTA_COOKIES_AND_CREME_40GR_C_20.png",
+    "description": "POCKY GALLETA CUBIERTA COOKIES AND CREME 40GR C/20",
+    "barcode": "*073141153157",
+    "has_image": true
+  },
+  {
+    "filename": "ALMOND_JOY_BAR.png",
+    "description": "ALMOND JOY  BAR",
+    "barcode": "3432004",
+    "has_image": true
+  },
+  {
+    "filename": "BOUNTY_BAR.png",
+    "description": "BOUNTY BAR",
+    "barcode": "5000159558280",
+    "has_image": false,
+    "error": "I/O operation on closed file."
+  }
+]
