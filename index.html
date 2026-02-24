@@ -74,6 +74,80 @@
 
     nav a:hover { color: var(--color-accent); }
 
+    /* --- CLIENT TICKER --- */
+    .ticker-section {
+      background: var(--color-white);
+      border-bottom: 1px solid var(--color-border);
+      padding: 14px 0;
+      overflow: hidden;
+    }
+
+    .ticker-label {
+      text-align: center;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #999;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: ticker-scroll 25s linear infinite;
+    }
+
+    .ticker-track:hover {
+      animation-play-state: paused;
+    }
+
+    .ticker-set {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      padding: 0 24px;
+    }
+
+    .ticker-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .ticker-item img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      opacity: 0.85;
+      filter: grayscale(100%);
+      transition: filter 0.3s, opacity 0.3s;
+    }
+
+    .ticker-item:hover img {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+
+    .ticker-item .client-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #888;
+      letter-spacing: 0.02em;
+      transition: color 0.3s;
+    }
+
+    .ticker-item:hover .client-name {
+      color: var(--color-accent);
+    }
+
+    @keyframes ticker-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
     /* --- HERO --- */
     .hero {
       background: linear-gradient(135deg, #0f4c75 0%, #1b262c 100%);
@@ -308,6 +382,29 @@
       </nav>
     </div>
   </header>
+
+  <!-- CLIENT TICKER -->
+  <div class="ticker-section">
+    <div class="ticker-label">Nuestros clientes confían en nosotros</div>
+    <div class="ticker-track">
+      <div class="ticker-set">
+        <div class="ticker-item"><img src="logos/asur.png" alt="ASUR" onerror="this.style.display='none'"><span class="client-name">ASUR Aeropuertos</span></div>
+        <div class="ticker-item"><img src="logos/atelier.png" alt="Atelier" onerror="this.style.display='none'"><span class="client-name">Hotel Atelier</span></div>
+        <div class="ticker-item"><img src="logos/vidanta.png" alt="Vidanta" onerror="this.style.display='none'"><span class="client-name">Hotel Vidanta</span></div>
+        <div class="ticker-item"><img src="logos/sensira.png" alt="Sensira" onerror="this.style.display='none'"><span class="client-name">Hotel Sensira</span></div>
+        <div class="ticker-item"><img src="logos/westin.png" alt="Westin" onerror="this.style.display='none'"><span class="client-name">Hotel Westin Cancún</span></div>
+        <div class="ticker-item"><img src="logos/nizuc.png" alt="NIZUC" onerror="this.style.display='none'"><span class="client-name">Hotel NIZUC</span></div>
+      </div>
+      <div class="ticker-set" aria-hidden="true">
+        <div class="ticker-item"><img src="logos/asur.png" alt="" onerror="this.style.display='none'"><span class="client-name">ASUR Aeropuertos</span></div>
+        <div class="ticker-item"><img src="logos/atelier.png" alt="" onerror="this.style.display='none'"><span class="client-name">Hotel Atelier</span></div>
+        <div class="ticker-item"><img src="logos/vidanta.png" alt="" onerror="this.style.display='none'"><span class="client-name">Hotel Vidanta</span></div>
+        <div class="ticker-item"><img src="logos/sensira.png" alt="" onerror="this.style.display='none'"><span class="client-name">Hotel Sensira</span></div>
+        <div class="ticker-item"><img src="logos/westin.png" alt="" onerror="this.style.display='none'"><span class="client-name">Hotel Westin Cancún</span></div>
+        <div class="ticker-item"><img src="logos/nizuc.png" alt="" onerror="this.style.display='none'"><span class="client-name">Hotel NIZUC</span></div>
+      </div>
+    </div>
+  </div>
 
   <!-- HERO -->
   <section class="hero">
